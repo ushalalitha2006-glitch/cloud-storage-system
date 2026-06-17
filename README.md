@@ -1,70 +1,102 @@
-# Getting Started with Create React App
+☁️ Cloud-Based File Storage System
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A secure cloud storage application built using React and Supabase. Users can authenticate with Google, upload files to cloud storage, view uploaded files, and delete files securely.
 
-## Available Scripts
+🚀 Features
+Google Authentication (OAuth 2.0)
+Secure Cloud File Storage
+File Upload Functionality
+View Uploaded Files
+Delete Files
+Cloud-Hosted Backend using Supabase
+Responsive User Interface
+Session Management
+🛠️ Technologies Used
+React.js
+Supabase
+Google OAuth
+JavaScript
+HTML5
+CSS3
+📋 Project Objective
 
-In the project directory, you can run:
+The objective of this project is to create a cloud-based file storage system similar to Google Drive that allows users to securely store and manage files online.
 
-### `npm start`
+🏗️ System Architecture
+User
+  │
+  ▼
+React Frontend
+  │
+  ▼
+Google OAuth Authentication
+  │
+  ▼
+Supabase Backend
+  │
+  ├── Authentication
+  └── Storage Bucket
+📂 Functionalities
+Authentication
+Sign in using Google Account
+Secure session handling
+Logout functionality
+File Management
+Upload files to cloud storage
+View uploaded files
+Delete files from storage
+Storage
+Files are stored in Supabase Storage Buckets
+Cloud-based access and management
+⚙️ Installation
+Clone Repository
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd cloud-storage-app
+Install Dependencies
+npm install
+Configure Environment Variables
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Create a .env file in the project root:
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+REACT_APP_SUPABASE_URL=YOUR_SUPABASE_URL
+REACT_APP_SUPABASE_ANON_KEY=YOUR_SUPABASE_ANON_KEY
+Run Application
+npm start
 
-### `npm test`
+Application runs on:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+http://localhost:3000
+☁️ Supabase Configuration
+Authentication
+Enable Google Provider
+Configure OAuth Redirect URLs
+Storage
 
-### `npm run build`
+Create a bucket named:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+files
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Enable appropriate storage policies for authenticated users.
+🔒 Security Features
+OAuth 2.0 Authentication
+User Session Management
+Protected Cloud Storage
+Secure API Access via Supabase
+📈 Future Enhancements
+File Sharing
+File Versioning
+Folder Management
+Search Functionality
+Drag-and-Drop Uploads
+Storage Usage Analytics
+👩‍💻 Author
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Banda Usha Lalitha
 
-### `npm run eject`
+B.Tech CSE Student
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+📌 Project Links
+GitHub Repository
+https://github.com/ushalalitha2006-glitch/cloud-storage-system
+Live Demo
+https://cloudstoragesystem.netlify.app/
